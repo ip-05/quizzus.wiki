@@ -8,7 +8,7 @@ Bearer <JWT AccessToken>
 ## Parameters
 ### Path
 ```yaml
-id: integer | string
+id: integer | "me"
 ```
 
 ## Responses
