@@ -1,19 +1,18 @@
-# `GET /users/{id}`
+# `GET` /users/{id}
 
-## Authorization
+Authorization
 ```
 Bearer <JWT AccessToken>
 ```
 
-## Parameters
-### Path
+Parameters
+Path
 ```yaml
 id: integer | "me"
 ```
 
-## Responses
-
-### 200 (OK)
+Responses
+200 (OK)
 ```json
 {
   "id": 0
@@ -22,7 +21,7 @@ id: integer | "me"
 }
 ```
 
-### 500 (Internal Server Error)
+500 (Internal Server Error)
 ```json
 {
   "err": "string"
