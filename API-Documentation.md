@@ -1,18 +1,24 @@
 # `GET` /users/{id}
 
-Authorization
+___
+
+**Authorization**
 ```
 Bearer <JWT AccessToken>
 ```
+___
 
-Parameters
-Path
+**Parameters**
+
+- Path
 ```yaml
 id: integer | "me"
 ```
+___
 
-Responses
-200 (OK)
+**Responses**
+
+- 200 (OK)
 ```json
 {
   "id": 0
@@ -21,31 +27,34 @@ Responses
 }
 ```
 
-500 (Internal Server Error)
+- 500 (Internal Server Error)
 ```json
 {
   "err": "string"
 }
 ```
+___
 
-# `PATCH /users/me`
-
-## Authorization
+# `PATCH` /users/me
+___
+**Authorization**
 ```
 Bearer <JWT AccessToken>
 ```
+___
 
-## Request Body
+**Request Body**
 ```json
 {
   "picture": "string"
   "name": "string"
 }
 ```
+___
 
-## Responses
+**Responses**
 
-### 200 (OK)
+- 200 (OK)
 ```json
 {
   "id": 0
@@ -54,45 +63,49 @@ Bearer <JWT AccessToken>
 }
 ```
 
-### 400 (Bad Request)
+- 400 (Bad Request)
 ```json
 {
   "err": "string"
 }
 ```
+___
 
-# `DELETE /users/me`
+# `DELETE` /users/me
 
-## Authorization
+___
+**Authorization**
 ```
 Bearer <JWT AccessToken>
 ```
+___
 
-## Responses
+**Responses**
 
-### 200 (OK)
+- 200 (OK)
 ```json
 {
   "message": "Successfully deleted"
 }
 ```
+___
 
-# `GET /auth/google`
+# `GET` /auth/google
 
-# `GET /auth/google/callback`
+# `GET` /auth/google/callback
 
-# `GET /games/{id}`
+# `GET` /games/{id}
 
-# `GET /games`
+# `GET` /games
 
-# `POST /games/{id}/favorite`
+# `POST` /games/{id}/favorite
 
-# `PATCH /games`
+# `PATCH` /games
 
-# `DELETE /games`
+# `DELETE` /games
 
-# `GET /sessions`
+# `GET` /sessions
 
-# `GET /sessions/{id}`
+# `GET` /sessions/{id}
 
-# `GET /ws`
+# `GET` /ws
